@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "mineCC",
+    "slug": "mineCC",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icons/university.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icons/education-cap.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icons/adaptation.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/images/icons/favorie.png"
+    }
+  }
+}
